@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra Boda — Invitación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Contenedor tipo vista mobile centrada en escritorio -->
+  <div class="app-shell">
+
+    <!-- FASE 1: Pantalla del Sobre Animado -->
+    <section id="envelope-screen" class="envelope-screen" aria-label="Entrada de la invitación">
+      <div class="envelope-wrapper" id="envelope-wrapper">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-preview">
+            <p class="letter-eyebrow">Estás invitado</p>
+            <h2 class="letter-names">Alfredo &amp; Mi Amor</h2>
+            <p class="letter-date">Próximamente</p>
+          </div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap" id="envelope-flap"></div>
+          <button type="button" class="wax-seal" id="wax-seal" aria-label="Abrir sobre">
+            <span>A&amp;A</span>
+          </button>
+        </div>
+      </div>
+
+      <form id="code-form" class="code-form" autocomplete="off">
+        <label for="guest-code" class="code-label">Ingresa tu código de invitado</label>
+        <div class="code-input-row">
+          <input
+            type="text"
+            id="guest-code"
+            placeholder="Ej. PRUEBA"
+            maxlength="20"
+            required
+          />
+          <button type="submit" id="open-btn">Abrir</button>
+        </div>
+        <p id="code-error" class="code-error" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- FASE 2: Invitación principal (estructura base) -->
+    <main id="invitation" class="invitation hidden">
+      <header class="card hero-card">
+        <p class="eyebrow">Bienvenidos</p>
+        <h1 class="script-title">Alfredo &amp; Mi Amor</h1>
+        <p id="guest-greeting" class="guest-greeting"></p>
+        <div class="divider"></div>
+        <p class="hero-copy">
+          Con mucha ilusión queremos compartir este día tan especial contigo.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2 class="section-title">Cuenta Regresiva</h2>
+        <p class="placeholder-text">Aquí irá el contador en vivo hasta la fecha de la boda.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Itinerario y Ubicaciones</h2>
+        <p class="placeholder-text">Timeline SVG con botones a Google Maps, Waze y calendario (.ics).</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Dress Code</h2>
+        <div class="palette-row">
+          <span class="swatch" style="background:#555a3c" title="Verde Olivo"></span>
+          <span class="swatch" style="background:#2d4a36" title="Verde Esmeralda"></span>
+          <span class="swatch" style="background:#4a3525" title="Chocolate"></span>
+          <span class="swatch" style="background:#9c5a3c" title="Terracota"></span>
+          <span class="swatch" style="background:#d9c8b4" title="Champagne"></span>
+          <span class="swatch" style="background:#1c1c1c" title="Negro"></span>
+        </div>
+        <p class="reserved-note">
+          <strong>Color reservado:</strong> Vino / Merlot (exclusivo de los novios)
+        </p>
+      </section>
+
+      <section class="card menu-card">
+        <h2 class="section-title">Menú</h2>
+        <p class="placeholder-text">Entrada · Plato fuerte · Postre</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Mesa de Regalos</h2>
+        <p class="placeholder-text">Lista con inventario en vivo (material de construcción, comida para perritas y lluvia de sobres).</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Álbum de Fotos &amp; QR</h2>
+        <p class="placeholder-text">Botón para tomar/subir fotos desde el celular y ver la galería compartida.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Confirmación (RSVP)</h2>
+        <p class="placeholder-text">Selección individual de pases, alergias y sugerencia de canción.</p>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
